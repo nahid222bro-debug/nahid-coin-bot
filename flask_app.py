@@ -1,8 +1,8 @@
 import json, os, requests
 from flask import Flask, request
 
-TOKEN = "YOUR_BOT_TOKEN"      # @BotFather থেকে নেওয়া টোকেন
-ADMIN_ID = 123456789          # আপনার নিজের টেলিগ্রাম ইউজার আইডি
+TOKEN = "9045296725:AAEkqwh3CffhCJWje-wmdoEzCBsrKXJWWAo"      # @BotFather থেকে নেওয়া টোকেন
+ADMIN_ID = 8920329234         # আপনার নিজের টেলিগ্রাম ইউজার আইডি
 API = f"https://api.telegram.org/bot{TOKEN}"
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
